@@ -21,8 +21,8 @@ const SONGS = [
     titleEn: "Overture to the Comic Opera “Orphée aux Enfers”",
     story:
       "그리스 신화의 오르페우스 이야기를 유쾌하게 뒤집은 오펜바흐의 희가극, 그 문을 여는 서곡입니다. 재미있게도 오늘 연주되는 이 서곡은 오펜바흐 자신이 아니라, 1860년 빈 공연을 위해 지휘자 카를 빈더가 극 중 선율들을 엮어 만든 것입니다.\n\n우아한 첼로의 노래와 화려한 바이올린 독주를 지나 곡의 마지막에 다다르면, 누구나 아는 그 선율 — 프렌치 캉캉 — 이 폭발하듯 쏟아집니다. 3년 만에 다시 무대에 서는 피아체볼레의 설렘을 담아, 오늘 밤의 첫 곡으로 준비했습니다.",
-    youtubeId: "thAtTTUeOpc",
-    videoCredit: "London Philharmonic Orchestra"
+    youtubeId: "knT1d5IMVgo",
+    videoCredit: "Evergreen Symphony Orchestra / Gernot Schmalfuss"
   },
   {
     part: 1,
