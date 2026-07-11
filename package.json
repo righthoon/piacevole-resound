@@ -1,0 +1,15 @@
+{
+  "name": "piacevole-resound",
+  "version": "1.0.0",
+  "description": "순천향대학교 의과대학 오케스트라 피아체볼레 제43회 정기연주회 RE:SOUND 디지털 프로그램북",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

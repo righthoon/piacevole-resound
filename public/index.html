@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RE:SOUND — 피아체볼레 제43회 정기연주회</title>
+  <meta name="description" content="순천향대학교 의과대학 오케스트라 피아체볼레 제43회 정기연주회 RE:SOUND 프로그램. 2026.08.28 부천시청 어울마당" />
+  <meta property="og:title" content="RE:SOUND — 피아체볼레 제43회 정기연주회" />
+  <meta property="og:description" content="3년의 침묵을 넘어, 다시 울려 퍼지는 선율. 2026.08.28 FRI 19:30 부천시청 어울마당" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Noto+Serif+KR:wght@300;400;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- 배경 물결 장식 -->
+  <div class="wave wave-top" aria-hidden="true">
+    <svg viewBox="0 0 400 300" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="gradTop" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#7ec850" stop-opacity="0.55"/>
+          <stop offset="55%" stop-color="#33b5a8" stop-opacity="0.4"/>
+          <stop offset="100%" stop-color="#2f7fd6" stop-opacity="0.45"/>
+        </linearGradient>
+      </defs>
+      <path d="M-20,0 C120,60 60,180 140,300 L-20,300 Z" fill="url(#gradTop)" opacity="0.5"/>
+      <path d="M-20,0 C90,80 30,200 90,300 L-20,300 Z" fill="url(#gradTop)" opacity="0.65"/>
+      <path d="M-20,0 C60,90 10,210 40,300 L-20,300 Z" fill="url(#gradTop)" opacity="0.8"/>
+    </svg>
+  </div>
+  <div class="wave wave-bottom" aria-hidden="true">
+    <svg viewBox="0 0 400 300" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="gradBottom" x1="1" y1="1" x2="0" y2="0">
+          <stop offset="0%" stop-color="#2f7fd6" stop-opacity="0.55"/>
+          <stop offset="60%" stop-color="#33b5a8" stop-opacity="0.4"/>
+          <stop offset="100%" stop-color="#7ec850" stop-opacity="0.45"/>
+        </linearGradient>
+      </defs>
+      <path d="M420,300 C280,240 340,120 260,0 L420,0 Z" fill="url(#gradBottom)" opacity="0.5"/>
+      <path d="M420,300 C310,220 370,100 310,0 L420,0 Z" fill="url(#gradBottom)" opacity="0.65"/>
+      <path d="M420,300 C340,210 390,90 360,0 L420,0 Z" fill="url(#gradBottom)" opacity="0.8"/>
+    </svg>
+  </div>
+
+  <main>
+    <!-- ===== 표지 ===== -->
+    <header class="hero">
+      <div class="molecule molecule-1" aria-hidden="true"></div>
+      <p class="hero-logo">Piacevole</p>
+      <p class="hero-org">순천향대학교 의과대학 오케스트라 피아체볼레</p>
+      <p class="hero-series">— 제43회 정기연주회 —</p>
+      <h1 class="hero-title">RE:SOUND</h1>
+      <p class="hero-tagline">3년의 침묵을 넘어, 다시 울려 퍼지는 선율</p>
+      <div class="hero-divider" aria-hidden="true">❧</div>
+      <p class="hero-date">2026. 08. 28. FRI 19:30</p>
+      <p class="hero-venue">부천시청 어울마당</p>
+      <p class="hero-credit">연주 피아체볼레 <span class="sep">|</span> 지휘 김기웅</p>
+      <div class="scroll-hint" aria-hidden="true">
+        <span>곡을 눌러 이야기와 음악을 만나보세요</span>
+        <div class="scroll-arrow">↓</div>
+      </div>
+    </header>
+
+    <!-- ===== 단체 / 지휘자 소개 ===== -->
+    <section class="about" id="about">
+      <h2 class="section-title">피아체볼레</h2>
+      <p class="section-sub">Piacevole — '즐겁게, 유쾌하게'라는 뜻의 음악 용어</p>
+      <p class="about-text">
+        피아체볼레는 순천향대학교 의과대학 학생들로 이루어진 오케스트라입니다.
+        진료실과 강의실을 오가는 바쁜 일상 속에서도 악기를 놓지 않은 단원들이
+        모여, 매년 정성껏 준비한 무대로 관객 여러분을 찾아갑니다.
+        제43회 정기연주회 'RE:SOUND'는 3년의 공백을 넘어 다시 울리는
+        피아체볼레의 소리를 담았습니다.
+      </p>
+      <div class="conductor">
+        <p class="conductor-role">지휘</p>
+        <p class="conductor-name">김기웅</p>
+      </div>
+    </section>
+
+    <!-- ===== 프로그램 ===== -->
+    <section class="program" id="program">
+      <h2 class="section-title">Program</h2>
+      <p class="section-sub">곡 제목을 누르면 곡의 이야기와 음악이 펼쳐집니다</p>
+      <div id="program-list"><!-- app.js가 채움 --></div>
+    </section>
+
+    <footer class="footer">
+      <p class="footer-logo">Piacevole</p>
+      <p>제43회 정기연주회 RE:SOUND</p>
+      <p>2026. 08. 28. FRI 19:30 · 부천시청 어울마당</p>
+      <p class="footer-small">순천향대학교 의과대학 오케스트라 피아체볼레</p>
+    </footer>
+  </main>
+
+  <script src="js/songs-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
