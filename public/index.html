@@ -4,98 +4,193 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>RE:SOUND — 피아체볼레 제43회 정기연주회</title>
-  <meta name="description" content="순천향대학교 의과대학 오케스트라 피아체볼레 제43회 정기연주회 RE:SOUND 프로그램. 2026.08.28 부천시청 어울마당" />
+  <meta name="description" content="순천향대학교 의과대학 오케스트라 피아체볼레 제43회 정기연주회 RE:SOUND 프로그램북. 2026. 08. 28. FRI 19:30 부천시청 어울마당" />
+  <meta name="theme-color" content="#FBFCFE" />
+  <meta property="og:type" content="website" />
   <meta property="og:title" content="RE:SOUND — 피아체볼레 제43회 정기연주회" />
-  <meta property="og:description" content="3년의 침묵을 넘어, 다시 울려 퍼지는 선율. 2026.08.28 FRI 19:30 부천시청 어울마당" />
+  <meta property="og:description" content="3년의 침묵을 넘어, 다시 울려 퍼지는 선율. 2026. 08. 28. FRI 19:30 부천시청 어울마당" />
+  <meta property="og:image" content="img/wordmark.png" />
+  <link rel="icon" href="img/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Noto+Serif+KR:wght@300;400;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400&family=Gowun+Batang:wght@400;700&family=IBM+Plex+Sans+KR:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
 
-  <!-- 배경 물결 장식 -->
-  <div class="wave wave-top" aria-hidden="true">
-    <svg viewBox="0 0 400 300" preserveAspectRatio="none">
-      <defs>
-        <linearGradient id="gradTop" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stop-color="#7ec850" stop-opacity="0.55"/>
-          <stop offset="55%" stop-color="#33b5a8" stop-opacity="0.4"/>
-          <stop offset="100%" stop-color="#2f7fd6" stop-opacity="0.45"/>
-        </linearGradient>
-      </defs>
-      <path d="M-20,0 C120,60 60,180 140,300 L-20,300 Z" fill="url(#gradTop)" opacity="0.5"/>
-      <path d="M-20,0 C90,80 30,200 90,300 L-20,300 Z" fill="url(#gradTop)" opacity="0.65"/>
-      <path d="M-20,0 C60,90 10,210 40,300 L-20,300 Z" fill="url(#gradTop)" opacity="0.8"/>
-    </svg>
+<!-- ── 포스터에서 가져온 배경 리본 ── -->
+<div class="bg" aria-hidden="true">
+  <img class="bg-ribbon bg-tl" src="img/ribbon-tl.jpg" alt="" />
+  <img class="bg-ribbon bg-bl" src="img/ribbon-bl.jpg" alt="" />
+  <img class="bg-ribbon bg-br" src="img/ribbon-br.jpg" alt="" />
+</div>
+
+<main>
+
+  <!-- ═══════════ 표지 ═══════════ -->
+  <header class="cover" id="cover">
+    <img class="cover-logo" src="img/logo.png" alt="Piacevole" width="900" height="399" />
+    <p class="cover-org">순천향대학교 의과대학 오케스트라 피아체볼레</p>
+    <img class="cover-series" src="img/orn-title.png" alt="제43회 정기연주회" />
+
+    <h1 class="cover-title">
+      <img src="img/wordmark.png" alt="RE:SOUND" width="1500" height="298" />
+      <span class="ripple" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+    </h1>
+
+    <p class="cover-tagline">
+      <img class="sq" src="img/squiggle.png" alt="" />
+      3년의 침묵을 넘어, 다시 울려 퍼지는 선율
+      <img class="sq sq-flip" src="img/squiggle.png" alt="" />
+    </p>
+
+    <img class="cover-rule" src="img/orn-divider.png" alt="" aria-hidden="true" />
+
+    <p class="cover-date">2026. 08. 28. <em>FRI</em> 19:30</p>
+    <p class="cover-venue">부천시청 어울마당</p>
+    <p class="cover-credit"><span>연주</span> 피아체볼레 <i>|</i> <span>지휘</span> 김기웅</p>
+    <p class="cover-support"><span>후원</span> 순천향대학교 의과대학 총동창회 · 부천시청</p>
+
+    <a class="cover-cue" href="#program">
+      프로그램 보기
+      <svg viewBox="0 0 16 22" aria-hidden="true"><path d="M8 2v16m0 0 5-5m-5 5-5-5" /></svg>
+    </a>
+  </header>
+
+  <!-- ═══════════ 프로그램 ═══════════ -->
+  <section class="sec" id="program">
+    <div class="sec-head">
+      <div class="tick" aria-hidden="true"></div>
+      <h2>프로그램</h2>
+      <p class="sec-en">Program</p>
+    </div>
+    <p class="sec-lead">곡을 누르면 해당 곡의 해설과 연주 영상으로 이동합니다.</p>
+    <div data-render="program"></div>
+    <dl class="credit-list">
+      <div><dt>지휘</dt><dd>김기웅</dd></div>
+      <div><dt>연주</dt><dd>순천향대학교 의과대학 오케스트라 피아체볼레</dd></div>
+    </dl>
+  </section>
+
+  <!-- ═══════════ 피아체볼레 ═══════════ -->
+  <section class="sec" id="about">
+    <div class="sec-head">
+      <div class="tick" aria-hidden="true"></div>
+      <h2>피아체볼레</h2>
+      <p class="sec-en">Piacevole</p>
+    </div>
+    <div data-render="about"></div>
+  </section>
+
+  <!-- ═══════════ 축사 ═══════════ -->
+  <section class="sec" id="greetings">
+    <div class="sec-head">
+      <div class="tick" aria-hidden="true"></div>
+      <h2>축사</h2>
+      <p class="sec-en">Greetings</p>
+    </div>
+    <div data-render="greetings"></div>
+  </section>
+
+  <!-- ═══════════ 프로그램 노트 ═══════════ -->
+  <section class="sec" id="notes">
+    <div class="sec-head">
+      <div class="tick" aria-hidden="true"></div>
+      <h2>프로그램 노트</h2>
+      <p class="sec-en">Program Note</p>
+    </div>
+    <p class="sec-lead">곡 제목을 누르면 해설과 연주 영상이 펼쳐집니다.</p>
+    <div data-render="notes"></div>
+  </section>
+
+  <!-- ═══════════ 지휘 ═══════════ -->
+  <section class="sec" id="conductor">
+    <div class="sec-head">
+      <div class="tick" aria-hidden="true"></div>
+      <h2>지휘</h2>
+      <p class="sec-en">Conductor</p>
+    </div>
+    <div data-render="conductor"></div>
+  </section>
+
+  <!-- ═══════════ 연주자 ═══════════ -->
+  <section class="sec" id="members">
+    <div class="sec-head">
+      <div class="tick" aria-hidden="true"></div>
+      <h2>연주자</h2>
+      <p class="sec-en">Performers</p>
+    </div>
+    <div data-render="members"></div>
+  </section>
+
+  <!-- ═══════════ 회장단 ═══════════ -->
+  <section class="sec" id="staff">
+    <div class="sec-head">
+      <div class="tick" aria-hidden="true"></div>
+      <h2>회장단</h2>
+      <p class="sec-en">Staff</p>
+    </div>
+    <div data-render="staff"></div>
+  </section>
+
+  <!-- ═══════════ 지도교수 ═══════════ -->
+  <section class="sec" id="advisors">
+    <div class="sec-head">
+      <div class="tick" aria-hidden="true"></div>
+      <h2>지도교수</h2>
+      <p class="sec-en">Advisors</p>
+    </div>
+    <div data-render="advisors"></div>
+  </section>
+
+  <!-- ═══════════ 도움을 주신 분들 ═══════════ -->
+  <section class="sec" id="thanks">
+    <div class="sec-head">
+      <div class="tick" aria-hidden="true"></div>
+      <h2>도움을 주신 분들</h2>
+      <p class="sec-en">Acknowledgements</p>
+    </div>
+    <div data-render="thanks"></div>
+  </section>
+
+  <footer class="foot">
+    <img class="foot-rule" src="img/orn-divider.png" alt="" aria-hidden="true" />
+    <img class="foot-logo" src="img/logo.png" alt="Piacevole" />
+    <p class="foot-line">제43회 정기연주회 RE:SOUND</p>
+    <p class="foot-line">2026. 08. 28. FRI 19:30 · 부천시청 어울마당</p>
+    <p class="foot-small">순천향대학교 의과대학 오케스트라 피아체볼레</p>
+  </footer>
+
+</main>
+
+<!-- ── 목차 ── -->
+<button class="toc-open" type="button" aria-expanded="false" aria-controls="toc">목차</button>
+
+<div class="toc" id="toc" hidden>
+  <div class="toc-panel" role="dialog" aria-modal="true" aria-label="목차">
+    <div class="toc-top">
+      <p class="toc-title">목차 <span>Contents</span></p>
+      <button class="toc-close" type="button" aria-label="목차 닫기">✕</button>
+    </div>
+    <nav>
+      <a href="#cover"><b>표지</b><span>Cover</span></a>
+      <a href="#program"><b>프로그램</b><span>Program</span></a>
+      <a href="#about"><b>피아체볼레</b><span>Piacevole</span></a>
+      <a href="#greetings"><b>축사</b><span>Greetings</span></a>
+      <a href="#notes"><b>프로그램 노트</b><span>Program Note</span></a>
+      <a href="#conductor"><b>지휘</b><span>Conductor</span></a>
+      <a href="#members"><b>연주자</b><span>Performers</span></a>
+      <a href="#staff"><b>회장단</b><span>Staff</span></a>
+      <a href="#advisors"><b>지도교수</b><span>Advisors</span></a>
+      <a href="#thanks"><b>도움을 주신 분들</b><span>Acknowledgements</span></a>
+    </nav>
   </div>
-  <div class="wave wave-bottom" aria-hidden="true">
-    <svg viewBox="0 0 400 300" preserveAspectRatio="none">
-      <defs>
-        <linearGradient id="gradBottom" x1="1" y1="1" x2="0" y2="0">
-          <stop offset="0%" stop-color="#2f7fd6" stop-opacity="0.55"/>
-          <stop offset="60%" stop-color="#33b5a8" stop-opacity="0.4"/>
-          <stop offset="100%" stop-color="#7ec850" stop-opacity="0.45"/>
-        </linearGradient>
-      </defs>
-      <path d="M420,300 C280,240 340,120 260,0 L420,0 Z" fill="url(#gradBottom)" opacity="0.5"/>
-      <path d="M420,300 C310,220 370,100 310,0 L420,0 Z" fill="url(#gradBottom)" opacity="0.65"/>
-      <path d="M420,300 C340,210 390,90 360,0 L420,0 Z" fill="url(#gradBottom)" opacity="0.8"/>
-    </svg>
-  </div>
+</div>
 
-  <main>
-    <!-- ===== 표지 ===== -->
-    <header class="hero">
-      <div class="molecule molecule-1" aria-hidden="true"></div>
-      <p class="hero-logo">Piacevole</p>
-      <p class="hero-org">순천향대학교 의과대학 오케스트라 피아체볼레</p>
-      <p class="hero-series">— 제43회 정기연주회 —</p>
-      <h1 class="hero-title">RE:SOUND</h1>
-      <p class="hero-tagline">3년의 침묵을 넘어, 다시 울려 퍼지는 선율</p>
-      <div class="hero-divider" aria-hidden="true">❧</div>
-      <p class="hero-date">2026. 08. 28. FRI 19:30</p>
-      <p class="hero-venue">부천시청 어울마당</p>
-      <p class="hero-credit">연주 피아체볼레 <span class="sep">|</span> 지휘 김기웅</p>
-      <div class="scroll-hint" aria-hidden="true">
-        <span>곡을 눌러 이야기와 음악을 만나보세요</span>
-        <div class="scroll-arrow">↓</div>
-      </div>
-    </header>
-
-    <!-- ===== 단체 / 지휘자 소개 ===== -->
-    <section class="about" id="about">
-      <h2 class="section-title">피아체볼레</h2>
-      <p class="section-sub">Piacevole — '즐겁게, 유쾌하게'라는 뜻의 음악 용어</p>
-      <p class="about-text">
-        피아체볼레는 순천향대학교 의과대학 학생들로 이루어진 오케스트라입니다.
-        진료실과 강의실을 오가는 바쁜 일상 속에서도 악기를 놓지 않은 단원들이
-        모여, 매년 정성껏 준비한 무대로 관객 여러분을 찾아갑니다.
-        제43회 정기연주회 'RE:SOUND'는 3년의 공백을 넘어 다시 울리는
-        피아체볼레의 소리를 담았습니다.
-      </p>
-      <div class="conductor">
-        <p class="conductor-role">지휘</p>
-        <p class="conductor-name">김기웅</p>
-      </div>
-    </section>
-
-    <!-- ===== 프로그램 ===== -->
-    <section class="program" id="program">
-      <h2 class="section-title">Program</h2>
-      <p class="section-sub">곡 제목을 누르면 곡의 이야기와 음악이 펼쳐집니다</p>
-      <div id="program-list"><!-- app.js가 채움 --></div>
-    </section>
-
-    <footer class="footer">
-      <p class="footer-logo">Piacevole</p>
-      <p>제43회 정기연주회 RE:SOUND</p>
-      <p>2026. 08. 28. FRI 19:30 · 부천시청 어울마당</p>
-      <p class="footer-small">순천향대학교 의과대학 오케스트라 피아체볼레</p>
-    </footer>
-  </main>
-
-  <script src="js/songs-data.js"></script>
-  <script src="js/app.js"></script>
+<script src="js/songs-data.js"></script>
+<script src="js/content-data.js"></script>
+<script src="js/app.js"></script>
 </body>
 </html>
