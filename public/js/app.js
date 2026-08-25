@@ -160,7 +160,7 @@
       t = t.trim();
       if (!t) return "";
       var cls = /^\d+기$/.test(t) ? "role-tag is-desk"      // 기수 — 회색
-             : /악장/.test(t)      ? "role-tag is-lead"      // 악장 · 관악장 — 파랑
+             : /악장|수석/.test(t) ? "role-tag is-lead"      // 악장 · 관수석 — 파랑
              :                       "role-tag";             // 파트장 — 초록
       return '<span class="' + cls + '">' + esc(t) + "</span>";
     }).join("");
