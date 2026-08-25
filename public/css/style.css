@@ -889,6 +889,28 @@ main {
   color: var(--ink-3); margin-top: 12px;
 }
 
+.foot-sns {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 18px;
+  padding: 8px 15px;
+  border: 1px solid var(--rule);
+  border-radius: 100px;
+  font-family: var(--sans);
+  font-weight: 400;
+  font-size: .8rem;
+  letter-spacing: .01em;
+  color: var(--indigo);
+  text-decoration: none;
+  transition: border-color .2s ease, color .2s ease;
+}
+.foot-sns:hover { border-color: var(--indigo); color: var(--navy); }
+.foot-sns svg {
+  width: 15px; height: 15px; flex: none;
+  fill: none; stroke: currentColor; stroke-width: 1.5;
+}
+
 /* ============================================================
    목차
    ============================================================ */

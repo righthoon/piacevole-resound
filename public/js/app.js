@@ -152,12 +152,19 @@
   }
 
   /* ---------- 연주자 ---------- */
+  // "성수진 (파트장, 47기)" → 성수진 + [파트장] + [47기]
   function nameHtml(raw) {
     var m = /^(.*?)\s*\(([^)]+)\)\s*$/.exec(raw);
     if (!m) return "<li>" + esc(raw) + "</li>";
-    var isLead = m[2].indexOf("악장") !== -1;
-    return "<li>" + esc(m[1]) +
-      '<span class="role-tag' + (isLead ? " is-lead" : "") + '">' + esc(m[2]) + "</span></li>";
+    var tags = m[2].split(",").map(function (t) {
+      t = t.trim();
+      if (!t) return "";
+      var cls = /^\d+기$/.test(t) ? "role-tag is-desk"      // 기수 — 회색
+             : /악장/.test(t)      ? "role-tag is-lead"      // 악장 · 관악장 — 파랑
+             :                       "role-tag";             // 파트장 — 초록
+      return '<span class="' + cls + '">' + esc(t) + "</span>";
+    }).join("");
+    return "<li>" + esc(m[1]) + tags + "</li>";
   }
 
   function renderMembers() {
