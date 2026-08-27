@@ -157,7 +157,7 @@ const STAFF = [
 
 /* ---------- 강사 · 객원 연주자 ----------
    note 는 이름 옆에 작게 붙습니다. 예) { name: "박지수", note: "1st" }
-   튜바 객원 성함은 아직 비어 있습니다 — players 에 { name: "..." } 를 넣으세요. */
+   객원이 아직 정해지지 않은 파트는 players 를 [] 로 비워 두면 — 로 표시됩니다. */
 const GUESTS = [
   { part: "바이올린", en: "Violin", players: [{ name: "박지수", note: "1st" }, { name: "김예은", note: "2nd" }] },
   { part: "비올라", en: "Viola", players: [{ name: "노지원" }] },
@@ -171,7 +171,7 @@ const GUESTS = [
   { part: "트럼펫", en: "Trumpet", players: [{ name: "유병영" }, { name: "김지민" }] },
   { part: "트럼본", en: "Trombone", players: [{ name: "유재성" }, { name: "기수인" }] },
   { part: "베이스 트럼본", en: "Bass Trombone", players: [{ name: "장요찬" }] },
-  { part: "튜바", en: "Tuba", players: [] },
+  { part: "튜바", en: "Tuba", players: [{ name: "서영찬" }] },
   { part: "팀파니", en: "Timpani", players: [{ name: "신선아" }] },
   { part: "타악기", en: "Percussion", players: [{ name: "윤주일" }, { name: "박영세" }] }
 ];
@@ -201,8 +201,8 @@ const SPONSORS = [
   { gi: "36기", names: ["김승모", "유중완"] },
   { gi: "37기", names: ["박정규", "이우승"] },
   { gi: "38기", names: ["김지연", "송가은", "송준기", "이은서", "조용훈", "조현지"] },
-  { gi: "39기", names: ["강채영", "김지원", "유재랑", "정예람"] },
-  { gi: "40기", names: ["윤소형", "최현빈"] },
+  { gi: "39기", names: ["강채영", "김지원", "노진솔", "설정민", "유재랑", "정예람"] },
+  { gi: "40기", names: ["윤소형", "이시현", "최현빈"] },
   { gi: "41기", names: ["김승현", "이학준", "정은지", "한승우"] },
   { gi: "42기", names: ["강은호", "신혜원"] },
   { gi: "",   names: ["전진석", "조명구"] }
